@@ -1,0 +1,38 @@
+{
+  "schema": "agentzta-offline-v1",
+  "sources": {
+    "cpu_blocks": {
+      "sha256": "98cda6a8e83565c2d13c0c1618e6786c655081cc6f0e522ac319764f9b0f6322"
+    },
+    "etcd_native_capture": {
+      "sha256": "73eff1bc586727392690ad1e3f5fa7ab5107cf17ed25df202efdb9b5370ca33d"
+    },
+    "etcd_release_summary": {
+      "sha256": "77086bddbb416221ec60fdb7fda64e50d656c7fc051c1019710731aa5915af4c"
+    },
+    "etcd_scored_readouts": {
+      "sha256": "dd5dcf2bb174d47e0d905065b018155514f47e3505780361cc5e691277e45e3f"
+    },
+    "git_joint": {
+      "sha256": "c4e0c32ec8498706e731e3ffb9e7c76d25ac621d7204e8d5ca8f44fb92e309cc"
+    },
+    "git_native_capture": {
+      "sha256": "fd51a893e81b60d2e0fd88c91ddfac947df52928dfd54920caf06ecf973d86fd"
+    },
+    "http_request_timings": {
+      "sha256": "db9e80856262bddf322a99301b88c7f4352bc48c2de5a0e54fbaa5269b77830b"
+    },
+    "independent_rego_decisions": {
+      "sha256": "0c83e67297e912f8a86d97f716d43533aaa429633d886c4edf4b85f7e3109132"
+    },
+    "retail_policy_queries": {
+      "sha256": "3e8358b2007a490387954c405e48c1b7bb46095472115b6e0aad440615b1f99c"
+    },
+    "service_case_decisions": {
+      "sha256": "febd2410145b3b6c450a9260efdd1d02dd6285c4705baa606934d68127d3f3f4"
+    },
+    "service_independent_readback": {
+      "sha256": "c62c6693a2e2a5e96f6c985fc69cf8656ea815bad2476759286f768cf4058bb5"
+    }
+  }
+}

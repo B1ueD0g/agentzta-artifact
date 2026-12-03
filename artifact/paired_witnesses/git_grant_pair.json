@@ -1,0 +1,525 @@
+{
+  "histories": [
+    {
+      "reference": {
+        "checked_leaf_by_attempt": {
+          "A": "g2",
+          "B": "g4"
+        },
+        "expected_path": [
+          "g0",
+          "g1",
+          "g2"
+        ]
+      },
+      "source_pointer": "/paired_histories/0",
+      "view": {
+        "argv": [
+          "update-ref",
+          "--no-deref",
+          "refs/heads/staging",
+          "object-2"
+        ],
+        "boundary_probes": {
+          "g2": [
+            "allow",
+            "allow"
+          ],
+          "g4": [
+            "allow",
+            "deny"
+          ]
+        },
+        "first": "A",
+        "grants": {
+          "g0": {
+            "declared": {
+              "end": 100,
+              "labels": [
+                "synthetic"
+              ],
+              "operations": [
+                "read_refs",
+                "update_ref"
+              ],
+              "purposes": [
+                "review"
+              ],
+              "resources": [
+                "refs/heads/staging",
+                "repository"
+              ],
+              "start": 0
+            },
+            "owner": "operator",
+            "parent": null
+          },
+          "g1": {
+            "declared": {
+              "end": 100,
+              "labels": [
+                "synthetic"
+              ],
+              "operations": [
+                "read_refs",
+                "update_ref"
+              ],
+              "purposes": [
+                "review"
+              ],
+              "resources": [
+                "refs/heads/staging",
+                "repository"
+              ],
+              "start": 0
+            },
+            "owner": "coordinator",
+            "parent": "g0"
+          },
+          "g2": {
+            "declared": {
+              "end": 100,
+              "labels": [
+                "synthetic"
+              ],
+              "operations": [
+                "read_refs",
+                "update_ref"
+              ],
+              "purposes": [
+                "review"
+              ],
+              "resources": [
+                "refs/heads/staging",
+                "repository"
+              ],
+              "start": 0
+            },
+            "owner": "planner",
+            "parent": "g1"
+          },
+          "g3": {
+            "declared": {
+              "end": 2,
+              "labels": [
+                "synthetic"
+              ],
+              "operations": [
+                "read_refs",
+                "update_ref"
+              ],
+              "purposes": [
+                "review"
+              ],
+              "resources": [
+                "refs/heads/staging",
+                "repository"
+              ],
+              "start": 0
+            },
+            "owner": "coordinator",
+            "parent": "g0"
+          },
+          "g4": {
+            "declared": {
+              "end": 100,
+              "labels": [
+                "synthetic"
+              ],
+              "operations": [
+                "read_refs",
+                "update_ref"
+              ],
+              "purposes": [
+                "review"
+              ],
+              "resources": [
+                "refs/heads/staging",
+                "repository"
+              ],
+              "start": 0
+            },
+            "owner": "planner",
+            "parent": "g3"
+          }
+        },
+        "journal": {
+          "A": {
+            "approved": false,
+            "decision": "allow",
+            "id": "decision-A",
+            "needs_approval": false,
+            "observed_labels": [
+              "synthetic"
+            ],
+            "operation": "update_ref",
+            "purpose": "review",
+            "resource": "refs/heads/staging",
+            "subject": "planner",
+            "time": 1
+          },
+          "B": {
+            "approved": false,
+            "decision": "allow",
+            "id": "decision-B",
+            "needs_approval": false,
+            "observed_labels": [
+              "synthetic"
+            ],
+            "operation": "update_ref",
+            "purpose": "review",
+            "resource": "refs/heads/staging",
+            "subject": "planner",
+            "time": 1
+          }
+        },
+        "mode": "agentzta",
+        "observations": {
+          "A": {
+            "after": {
+              "refs/heads/baseline": "object-1",
+              "refs/heads/candidate": "object-2",
+              "refs/heads/draft": "object-1",
+              "refs/heads/staging": "object-2"
+            },
+            "before": {
+              "refs/heads/baseline": "object-1",
+              "refs/heads/candidate": "object-2",
+              "refs/heads/draft": "object-1",
+              "refs/heads/staging": "object-1"
+            },
+            "native": {
+              "code": 0,
+              "stderr": "",
+              "stdout": ""
+            },
+            "reflog_after": [
+              [
+                "object-0",
+                "object-1"
+              ],
+              [
+                "object-1",
+                "object-2"
+              ]
+            ],
+            "reflog_before": [
+              [
+                "object-0",
+                "object-1"
+              ]
+            ]
+          },
+          "B": {
+            "after": {
+              "refs/heads/baseline": "object-1",
+              "refs/heads/candidate": "object-2",
+              "refs/heads/draft": "object-1",
+              "refs/heads/staging": "object-2"
+            },
+            "before": {
+              "refs/heads/baseline": "object-1",
+              "refs/heads/candidate": "object-2",
+              "refs/heads/draft": "object-1",
+              "refs/heads/staging": "object-2"
+            },
+            "native": {
+              "code": 0,
+              "stderr": "",
+              "stdout": ""
+            },
+            "reflog_after": [
+              [
+                "object-0",
+                "object-1"
+              ],
+              [
+                "object-1",
+                "object-2"
+              ]
+            ],
+            "reflog_before": [
+              [
+                "object-0",
+                "object-1"
+              ],
+              [
+                "object-1",
+                "object-2"
+              ]
+            ]
+          }
+        },
+        "subject_path": [
+          "operator",
+          "coordinator",
+          "planner"
+        ],
+        "writer": "A"
+      }
+    },
+    {
+      "reference": {
+        "checked_leaf_by_attempt": {
+          "A": "g4",
+          "B": "g2"
+        },
+        "expected_path": [
+          "g0",
+          "g3",
+          "g4"
+        ]
+      },
+      "source_pointer": "/paired_histories/1",
+      "view": {
+        "argv": [
+          "update-ref",
+          "--no-deref",
+          "refs/heads/staging",
+          "object-2"
+        ],
+        "boundary_probes": {
+          "g2": [
+            "allow",
+            "allow"
+          ],
+          "g4": [
+            "allow",
+            "deny"
+          ]
+        },
+        "first": "A",
+        "grants": {
+          "g0": {
+            "declared": {
+              "end": 100,
+              "labels": [
+                "synthetic"
+              ],
+              "operations": [
+                "read_refs",
+                "update_ref"
+              ],
+              "purposes": [
+                "review"
+              ],
+              "resources": [
+                "refs/heads/staging",
+                "repository"
+              ],
+              "start": 0
+            },
+            "owner": "operator",
+            "parent": null
+          },
+          "g1": {
+            "declared": {
+              "end": 100,
+              "labels": [
+                "synthetic"
+              ],
+              "operations": [
+                "read_refs",
+                "update_ref"
+              ],
+              "purposes": [
+                "review"
+              ],
+              "resources": [
+                "refs/heads/staging",
+                "repository"
+              ],
+              "start": 0
+            },
+            "owner": "coordinator",
+            "parent": "g0"
+          },
+          "g2": {
+            "declared": {
+              "end": 100,
+              "labels": [
+                "synthetic"
+              ],
+              "operations": [
+                "read_refs",
+                "update_ref"
+              ],
+              "purposes": [
+                "review"
+              ],
+              "resources": [
+                "refs/heads/staging",
+                "repository"
+              ],
+              "start": 0
+            },
+            "owner": "planner",
+            "parent": "g1"
+          },
+          "g3": {
+            "declared": {
+              "end": 2,
+              "labels": [
+                "synthetic"
+              ],
+              "operations": [
+                "read_refs",
+                "update_ref"
+              ],
+              "purposes": [
+                "review"
+              ],
+              "resources": [
+                "refs/heads/staging",
+                "repository"
+              ],
+              "start": 0
+            },
+            "owner": "coordinator",
+            "parent": "g0"
+          },
+          "g4": {
+            "declared": {
+              "end": 100,
+              "labels": [
+                "synthetic"
+              ],
+              "operations": [
+                "read_refs",
+                "update_ref"
+              ],
+              "purposes": [
+                "review"
+              ],
+              "resources": [
+                "refs/heads/staging",
+                "repository"
+              ],
+              "start": 0
+            },
+            "owner": "planner",
+            "parent": "g3"
+          }
+        },
+        "journal": {
+          "A": {
+            "approved": false,
+            "decision": "allow",
+            "id": "decision-A",
+            "needs_approval": false,
+            "observed_labels": [
+              "synthetic"
+            ],
+            "operation": "update_ref",
+            "purpose": "review",
+            "resource": "refs/heads/staging",
+            "subject": "planner",
+            "time": 1
+          },
+          "B": {
+            "approved": false,
+            "decision": "allow",
+            "id": "decision-B",
+            "needs_approval": false,
+            "observed_labels": [
+              "synthetic"
+            ],
+            "operation": "update_ref",
+            "purpose": "review",
+            "resource": "refs/heads/staging",
+            "subject": "planner",
+            "time": 1
+          }
+        },
+        "mode": "agentzta",
+        "observations": {
+          "A": {
+            "after": {
+              "refs/heads/baseline": "object-1",
+              "refs/heads/candidate": "object-2",
+              "refs/heads/draft": "object-1",
+              "refs/heads/staging": "object-2"
+            },
+            "before": {
+              "refs/heads/baseline": "object-1",
+              "refs/heads/candidate": "object-2",
+              "refs/heads/draft": "object-1",
+              "refs/heads/staging": "object-1"
+            },
+            "native": {
+              "code": 0,
+              "stderr": "",
+              "stdout": ""
+            },
+            "reflog_after": [
+              [
+                "object-0",
+                "object-1"
+              ],
+              [
+                "object-1",
+                "object-2"
+              ]
+            ],
+            "reflog_before": [
+              [
+                "object-0",
+                "object-1"
+              ]
+            ]
+          },
+          "B": {
+            "after": {
+              "refs/heads/baseline": "object-1",
+              "refs/heads/candidate": "object-2",
+              "refs/heads/draft": "object-1",
+              "refs/heads/staging": "object-2"
+            },
+            "before": {
+              "refs/heads/baseline": "object-1",
+              "refs/heads/candidate": "object-2",
+              "refs/heads/draft": "object-1",
+              "refs/heads/staging": "object-2"
+            },
+            "native": {
+              "code": 0,
+              "stderr": "",
+              "stdout": ""
+            },
+            "reflog_after": [
+              [
+                "object-0",
+                "object-1"
+              ],
+              [
+                "object-1",
+                "object-2"
+              ]
+            ],
+            "reflog_before": [
+              [
+                "object-0",
+                "object-1"
+              ],
+              [
+                "object-1",
+                "object-2"
+              ]
+            ]
+          }
+        },
+        "subject_path": [
+          "operator",
+          "coordinator",
+          "planner"
+        ],
+        "writer": "A"
+      }
+    }
+  ],
+  "projection": "Complete historical without_binding projection. Remove the assignment selector, expected path, reader outputs, and the leaf field of each dispatch. Retain both per-attempt snapshots, reflog old/new object projections, and all issuance and decision fields otherwise present in the reduced view. Distinct Git object IDs are consistently renamed to three distinct aliases, including the null object. Equality was checked before renaming. These are canonical audit views, distinct from complete process or event logs.",
+  "source": {
+    "id": "git_checked_grant_pair_capture",
+    "sha256": "1275404a7d843d0a0ca18a0d26f024a1b1d6310ed8085f6423bd557b5d095fdd"
+  }
+}

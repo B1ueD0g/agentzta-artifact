@@ -1,0 +1,17 @@
+cff-version: 1.2.0
+message: "If you use the AgentZTA review artifact, please cite this version."
+title: "AgentZTA Review Artifact"
+type: dataset
+authors:
+  - family-names: Bu
+    given-names: Songbo
+  - family-names: Tan
+    given-names: Zhizhong
+  - family-names: Song
+    given-names: Qiaochu
+  - family-names: Qin
+    given-names: Peng
+version: "1.0.0"
+date-released: "2026-12-03"
+repository-code: "https://github.com/B1ueD0g/agentzta-artifact"
+url: "https://github.com/B1ueD0g/agentzta-artifact/releases/tag/v1.0.0"

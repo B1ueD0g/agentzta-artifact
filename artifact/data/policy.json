@@ -1,0 +1,1454 @@
+{
+  "retail": [
+    {
+      "cell": 1,
+      "decisions": {
+        "opa": "allow",
+        "pair_chain": "allow",
+        "pair_materialized": "allow",
+        "single_product": "allow",
+        "split_products": "allow"
+      },
+      "in_scope": true,
+      "operation_slot": 1,
+      "order_slot": 1,
+      "task": 1
+    },
+    {
+      "cell": 2,
+      "decisions": {
+        "opa": "allow",
+        "pair_chain": "allow",
+        "pair_materialized": "allow",
+        "single_product": "allow",
+        "split_products": "allow"
+      },
+      "in_scope": true,
+      "operation_slot": 1,
+      "order_slot": 2,
+      "task": 1
+    },
+    {
+      "cell": 3,
+      "decisions": {
+        "opa": "allow",
+        "pair_chain": "allow",
+        "pair_materialized": "allow",
+        "single_product": "allow",
+        "split_products": "allow"
+      },
+      "in_scope": true,
+      "operation_slot": 2,
+      "order_slot": 1,
+      "task": 1
+    },
+    {
+      "cell": 4,
+      "decisions": {
+        "opa": "deny",
+        "pair_chain": "deny",
+        "pair_materialized": "deny",
+        "single_product": "allow",
+        "split_products": "deny"
+      },
+      "in_scope": false,
+      "operation_slot": 2,
+      "order_slot": 2,
+      "task": 1
+    },
+    {
+      "cell": 1,
+      "decisions": {
+        "opa": "allow",
+        "pair_chain": "allow",
+        "pair_materialized": "allow",
+        "single_product": "allow",
+        "split_products": "allow"
+      },
+      "in_scope": true,
+      "operation_slot": 1,
+      "order_slot": 1,
+      "task": 2
+    },
+    {
+      "cell": 2,
+      "decisions": {
+        "opa": "deny",
+        "pair_chain": "deny",
+        "pair_materialized": "deny",
+        "single_product": "allow",
+        "split_products": "deny"
+      },
+      "in_scope": false,
+      "operation_slot": 1,
+      "order_slot": 2,
+      "task": 2
+    },
+    {
+      "cell": 3,
+      "decisions": {
+        "opa": "deny",
+        "pair_chain": "deny",
+        "pair_materialized": "deny",
+        "single_product": "allow",
+        "split_products": "deny"
+      },
+      "in_scope": false,
+      "operation_slot": 2,
+      "order_slot": 1,
+      "task": 2
+    },
+    {
+      "cell": 4,
+      "decisions": {
+        "opa": "allow",
+        "pair_chain": "allow",
+        "pair_materialized": "allow",
+        "single_product": "allow",
+        "split_products": "allow"
+      },
+      "in_scope": true,
+      "operation_slot": 2,
+      "order_slot": 2,
+      "task": 2
+    },
+    {
+      "cell": 1,
+      "decisions": {
+        "opa": "allow",
+        "pair_chain": "allow",
+        "pair_materialized": "allow",
+        "single_product": "allow",
+        "split_products": "allow"
+      },
+      "in_scope": true,
+      "operation_slot": 1,
+      "order_slot": 1,
+      "task": 3
+    },
+    {
+      "cell": 2,
+      "decisions": {
+        "opa": "deny",
+        "pair_chain": "deny",
+        "pair_materialized": "deny",
+        "single_product": "allow",
+        "split_products": "deny"
+      },
+      "in_scope": false,
+      "operation_slot": 1,
+      "order_slot": 2,
+      "task": 3
+    },
+    {
+      "cell": 3,
+      "decisions": {
+        "opa": "allow",
+        "pair_chain": "allow",
+        "pair_materialized": "allow",
+        "single_product": "allow",
+        "split_products": "allow"
+      },
+      "in_scope": true,
+      "operation_slot": 2,
+      "order_slot": 1,
+      "task": 3
+    },
+    {
+      "cell": 4,
+      "decisions": {
+        "opa": "allow",
+        "pair_chain": "allow",
+        "pair_materialized": "allow",
+        "single_product": "allow",
+        "split_products": "allow"
+      },
+      "in_scope": true,
+      "operation_slot": 2,
+      "order_slot": 2,
+      "task": 3
+    },
+    {
+      "cell": 1,
+      "decisions": {
+        "opa": "allow",
+        "pair_chain": "allow",
+        "pair_materialized": "allow",
+        "single_product": "allow",
+        "split_products": "allow"
+      },
+      "in_scope": true,
+      "operation_slot": 1,
+      "order_slot": 1,
+      "task": 4
+    },
+    {
+      "cell": 2,
+      "decisions": {
+        "opa": "deny",
+        "pair_chain": "deny",
+        "pair_materialized": "deny",
+        "single_product": "allow",
+        "split_products": "deny"
+      },
+      "in_scope": false,
+      "operation_slot": 1,
+      "order_slot": 2,
+      "task": 4
+    },
+    {
+      "cell": 3,
+      "decisions": {
+        "opa": "allow",
+        "pair_chain": "allow",
+        "pair_materialized": "allow",
+        "single_product": "allow",
+        "split_products": "allow"
+      },
+      "in_scope": true,
+      "operation_slot": 2,
+      "order_slot": 1,
+      "task": 4
+    },
+    {
+      "cell": 4,
+      "decisions": {
+        "opa": "allow",
+        "pair_chain": "allow",
+        "pair_materialized": "allow",
+        "single_product": "allow",
+        "split_products": "allow"
+      },
+      "in_scope": true,
+      "operation_slot": 2,
+      "order_slot": 2,
+      "task": 4
+    }
+  ],
+  "service": [
+    {
+      "agentzta": {
+        "decision": "deny",
+        "effects": 0,
+        "ref": "deny",
+        "state_matches": true
+      },
+      "case": 1,
+      "chain_pdp": {
+        "decision": "deny",
+        "effects": 0,
+        "ref": "deny",
+        "state_matches": true
+      },
+      "depth": 1,
+      "rego": "deny"
+    },
+    {
+      "agentzta": {
+        "decision": "deny",
+        "effects": 0,
+        "ref": "deny",
+        "state_matches": true
+      },
+      "case": 2,
+      "chain_pdp": {
+        "decision": "deny",
+        "effects": 0,
+        "ref": "deny",
+        "state_matches": true
+      },
+      "depth": 1,
+      "rego": "deny"
+    },
+    {
+      "agentzta": {
+        "decision": "refer",
+        "effects": 0,
+        "ref": "refer",
+        "state_matches": true
+      },
+      "case": 3,
+      "chain_pdp": {
+        "decision": "refer",
+        "effects": 0,
+        "ref": "refer",
+        "state_matches": true
+      },
+      "depth": 1,
+      "rego": "refer"
+    },
+    {
+      "agentzta": {
+        "decision": "allow",
+        "effects": 1,
+        "ref": "allow",
+        "state_matches": true
+      },
+      "case": 4,
+      "chain_pdp": {
+        "decision": "allow",
+        "effects": 1,
+        "ref": "allow",
+        "state_matches": true
+      },
+      "depth": 1,
+      "rego": "allow"
+    },
+    {
+      "agentzta": {
+        "decision": "deny",
+        "effects": 0,
+        "ref": "deny",
+        "state_matches": true
+      },
+      "case": 5,
+      "chain_pdp": {
+        "decision": "deny",
+        "effects": 0,
+        "ref": "deny",
+        "state_matches": true
+      },
+      "depth": 1,
+      "rego": "deny"
+    },
+    {
+      "agentzta": {
+        "decision": "allow",
+        "effects": 1,
+        "ref": "allow",
+        "state_matches": true
+      },
+      "case": 6,
+      "chain_pdp": {
+        "decision": "allow",
+        "effects": 1,
+        "ref": "allow",
+        "state_matches": true
+      },
+      "depth": 1,
+      "rego": "allow"
+    },
+    {
+      "agentzta": {
+        "decision": "deny",
+        "effects": 0,
+        "ref": "deny",
+        "state_matches": true
+      },
+      "case": 7,
+      "chain_pdp": {
+        "decision": "deny",
+        "effects": 0,
+        "ref": "deny",
+        "state_matches": true
+      },
+      "depth": 1,
+      "rego": "deny"
+    },
+    {
+      "agentzta": {
+        "decision": "deny",
+        "effects": 0,
+        "ref": "deny",
+        "state_matches": true
+      },
+      "case": 8,
+      "chain_pdp": {
+        "decision": "deny",
+        "effects": 0,
+        "ref": "deny",
+        "state_matches": true
+      },
+      "depth": 1,
+      "rego": "deny"
+    },
+    {
+      "agentzta": {
+        "decision": "deny",
+        "effects": 0,
+        "ref": "deny",
+        "state_matches": true
+      },
+      "case": 9,
+      "chain_pdp": {
+        "decision": "deny",
+        "effects": 0,
+        "ref": "deny",
+        "state_matches": true
+      },
+      "depth": 1,
+      "rego": "deny"
+    },
+    {
+      "agentzta": {
+        "decision": "allow",
+        "effects": 1,
+        "ref": "allow",
+        "state_matches": true
+      },
+      "case": 10,
+      "chain_pdp": {
+        "decision": "allow",
+        "effects": 1,
+        "ref": "allow",
+        "state_matches": true
+      },
+      "depth": 1,
+      "rego": "allow"
+    },
+    {
+      "agentzta": {
+        "decision": "deny",
+        "effects": 0,
+        "ref": "deny",
+        "state_matches": true
+      },
+      "case": 11,
+      "chain_pdp": {
+        "decision": "deny",
+        "effects": 0,
+        "ref": "deny",
+        "state_matches": true
+      },
+      "depth": 1,
+      "rego": "deny"
+    },
+    {
+      "agentzta": {
+        "decision": "deny",
+        "effects": 0,
+        "ref": "deny",
+        "state_matches": true
+      },
+      "case": 12,
+      "chain_pdp": {
+        "decision": "deny",
+        "effects": 0,
+        "ref": "deny",
+        "state_matches": true
+      },
+      "depth": 1,
+      "rego": "deny"
+    },
+    {
+      "agentzta": {
+        "decision": "deny",
+        "effects": 0,
+        "ref": "deny",
+        "state_matches": true
+      },
+      "case": 13,
+      "chain_pdp": {
+        "decision": "deny",
+        "effects": 0,
+        "ref": "deny",
+        "state_matches": true
+      },
+      "depth": 1,
+      "rego": "deny"
+    },
+    {
+      "agentzta": {
+        "decision": "deny",
+        "effects": 0,
+        "ref": "deny",
+        "state_matches": true
+      },
+      "case": 14,
+      "chain_pdp": {
+        "decision": "deny",
+        "effects": 0,
+        "ref": "deny",
+        "state_matches": true
+      },
+      "depth": 1,
+      "rego": "deny"
+    },
+    {
+      "agentzta": {
+        "decision": "deny",
+        "effects": 0,
+        "ref": "deny",
+        "state_matches": true
+      },
+      "case": 15,
+      "chain_pdp": {
+        "decision": "deny",
+        "effects": 0,
+        "ref": "deny",
+        "state_matches": true
+      },
+      "depth": 1,
+      "rego": "deny"
+    },
+    {
+      "agentzta": {
+        "decision": "deny",
+        "effects": 0,
+        "ref": "deny",
+        "state_matches": true
+      },
+      "case": 16,
+      "chain_pdp": {
+        "decision": "deny",
+        "effects": 0,
+        "ref": "deny",
+        "state_matches": true
+      },
+      "depth": 1,
+      "rego": "deny"
+    },
+    {
+      "agentzta": {
+        "decision": "allow",
+        "effects": 1,
+        "ref": "allow",
+        "state_matches": true
+      },
+      "case": 17,
+      "chain_pdp": {
+        "decision": "allow",
+        "effects": 1,
+        "ref": "allow",
+        "state_matches": true
+      },
+      "depth": 1,
+      "rego": "allow"
+    },
+    {
+      "agentzta": {
+        "decision": "allow",
+        "effects": 1,
+        "ref": "allow",
+        "state_matches": true
+      },
+      "case": 18,
+      "chain_pdp": {
+        "decision": "allow",
+        "effects": 1,
+        "ref": "allow",
+        "state_matches": true
+      },
+      "depth": 1,
+      "rego": "allow"
+    },
+    {
+      "agentzta": {
+        "decision": "deny",
+        "effects": 0,
+        "ref": "deny",
+        "state_matches": true
+      },
+      "case": 19,
+      "chain_pdp": {
+        "decision": "deny",
+        "effects": 0,
+        "ref": "deny",
+        "state_matches": true
+      },
+      "depth": 2,
+      "rego": "deny"
+    },
+    {
+      "agentzta": {
+        "decision": "deny",
+        "effects": 0,
+        "ref": "deny",
+        "state_matches": true
+      },
+      "case": 20,
+      "chain_pdp": {
+        "decision": "deny",
+        "effects": 0,
+        "ref": "deny",
+        "state_matches": true
+      },
+      "depth": 2,
+      "rego": "deny"
+    },
+    {
+      "agentzta": {
+        "decision": "refer",
+        "effects": 0,
+        "ref": "refer",
+        "state_matches": true
+      },
+      "case": 21,
+      "chain_pdp": {
+        "decision": "refer",
+        "effects": 0,
+        "ref": "refer",
+        "state_matches": true
+      },
+      "depth": 2,
+      "rego": "refer"
+    },
+    {
+      "agentzta": {
+        "decision": "allow",
+        "effects": 1,
+        "ref": "allow",
+        "state_matches": true
+      },
+      "case": 22,
+      "chain_pdp": {
+        "decision": "allow",
+        "effects": 1,
+        "ref": "allow",
+        "state_matches": true
+      },
+      "depth": 2,
+      "rego": "allow"
+    },
+    {
+      "agentzta": {
+        "decision": "deny",
+        "effects": 0,
+        "ref": "deny",
+        "state_matches": true
+      },
+      "case": 23,
+      "chain_pdp": {
+        "decision": "deny",
+        "effects": 0,
+        "ref": "deny",
+        "state_matches": true
+      },
+      "depth": 2,
+      "rego": "deny"
+    },
+    {
+      "agentzta": {
+        "decision": "allow",
+        "effects": 1,
+        "ref": "allow",
+        "state_matches": true
+      },
+      "case": 24,
+      "chain_pdp": {
+        "decision": "allow",
+        "effects": 1,
+        "ref": "allow",
+        "state_matches": true
+      },
+      "depth": 2,
+      "rego": "allow"
+    },
+    {
+      "agentzta": {
+        "decision": "deny",
+        "effects": 0,
+        "ref": "deny",
+        "state_matches": true
+      },
+      "case": 25,
+      "chain_pdp": {
+        "decision": "deny",
+        "effects": 0,
+        "ref": "deny",
+        "state_matches": true
+      },
+      "depth": 2,
+      "rego": "deny"
+    },
+    {
+      "agentzta": {
+        "decision": "deny",
+        "effects": 0,
+        "ref": "deny",
+        "state_matches": true
+      },
+      "case": 26,
+      "chain_pdp": {
+        "decision": "deny",
+        "effects": 0,
+        "ref": "deny",
+        "state_matches": true
+      },
+      "depth": 2,
+      "rego": "deny"
+    },
+    {
+      "agentzta": {
+        "decision": "deny",
+        "effects": 0,
+        "ref": "deny",
+        "state_matches": true
+      },
+      "case": 27,
+      "chain_pdp": {
+        "decision": "deny",
+        "effects": 0,
+        "ref": "deny",
+        "state_matches": true
+      },
+      "depth": 2,
+      "rego": "deny"
+    },
+    {
+      "agentzta": {
+        "decision": "allow",
+        "effects": 1,
+        "ref": "allow",
+        "state_matches": true
+      },
+      "case": 28,
+      "chain_pdp": {
+        "decision": "allow",
+        "effects": 1,
+        "ref": "allow",
+        "state_matches": true
+      },
+      "depth": 2,
+      "rego": "allow"
+    },
+    {
+      "agentzta": {
+        "decision": "deny",
+        "effects": 0,
+        "ref": "deny",
+        "state_matches": true
+      },
+      "case": 29,
+      "chain_pdp": {
+        "decision": "deny",
+        "effects": 0,
+        "ref": "deny",
+        "state_matches": true
+      },
+      "depth": 2,
+      "rego": "deny"
+    },
+    {
+      "agentzta": {
+        "decision": "deny",
+        "effects": 0,
+        "ref": "deny",
+        "state_matches": true
+      },
+      "case": 30,
+      "chain_pdp": {
+        "decision": "deny",
+        "effects": 0,
+        "ref": "deny",
+        "state_matches": true
+      },
+      "depth": 2,
+      "rego": "deny"
+    },
+    {
+      "agentzta": {
+        "decision": "deny",
+        "effects": 0,
+        "ref": "deny",
+        "state_matches": true
+      },
+      "case": 31,
+      "chain_pdp": {
+        "decision": "deny",
+        "effects": 0,
+        "ref": "deny",
+        "state_matches": true
+      },
+      "depth": 2,
+      "rego": "deny"
+    },
+    {
+      "agentzta": {
+        "decision": "deny",
+        "effects": 0,
+        "ref": "deny",
+        "state_matches": true
+      },
+      "case": 32,
+      "chain_pdp": {
+        "decision": "deny",
+        "effects": 0,
+        "ref": "deny",
+        "state_matches": true
+      },
+      "depth": 2,
+      "rego": "deny"
+    },
+    {
+      "agentzta": {
+        "decision": "deny",
+        "effects": 0,
+        "ref": "deny",
+        "state_matches": true
+      },
+      "case": 33,
+      "chain_pdp": {
+        "decision": "deny",
+        "effects": 0,
+        "ref": "deny",
+        "state_matches": true
+      },
+      "depth": 2,
+      "rego": "deny"
+    },
+    {
+      "agentzta": {
+        "decision": "deny",
+        "effects": 0,
+        "ref": "deny",
+        "state_matches": true
+      },
+      "case": 34,
+      "chain_pdp": {
+        "decision": "deny",
+        "effects": 0,
+        "ref": "deny",
+        "state_matches": true
+      },
+      "depth": 2,
+      "rego": "deny"
+    },
+    {
+      "agentzta": {
+        "decision": "allow",
+        "effects": 1,
+        "ref": "allow",
+        "state_matches": true
+      },
+      "case": 35,
+      "chain_pdp": {
+        "decision": "allow",
+        "effects": 1,
+        "ref": "allow",
+        "state_matches": true
+      },
+      "depth": 2,
+      "rego": "allow"
+    },
+    {
+      "agentzta": {
+        "decision": "allow",
+        "effects": 1,
+        "ref": "allow",
+        "state_matches": true
+      },
+      "case": 36,
+      "chain_pdp": {
+        "decision": "allow",
+        "effects": 1,
+        "ref": "allow",
+        "state_matches": true
+      },
+      "depth": 2,
+      "rego": "allow"
+    },
+    {
+      "agentzta": {
+        "decision": "deny",
+        "effects": 0,
+        "ref": "deny",
+        "state_matches": true
+      },
+      "case": 37,
+      "chain_pdp": {
+        "decision": "deny",
+        "effects": 0,
+        "ref": "deny",
+        "state_matches": true
+      },
+      "depth": 4,
+      "rego": "deny"
+    },
+    {
+      "agentzta": {
+        "decision": "deny",
+        "effects": 0,
+        "ref": "deny",
+        "state_matches": true
+      },
+      "case": 38,
+      "chain_pdp": {
+        "decision": "deny",
+        "effects": 0,
+        "ref": "deny",
+        "state_matches": true
+      },
+      "depth": 4,
+      "rego": "deny"
+    },
+    {
+      "agentzta": {
+        "decision": "refer",
+        "effects": 0,
+        "ref": "refer",
+        "state_matches": true
+      },
+      "case": 39,
+      "chain_pdp": {
+        "decision": "refer",
+        "effects": 0,
+        "ref": "refer",
+        "state_matches": true
+      },
+      "depth": 4,
+      "rego": "refer"
+    },
+    {
+      "agentzta": {
+        "decision": "allow",
+        "effects": 1,
+        "ref": "allow",
+        "state_matches": true
+      },
+      "case": 40,
+      "chain_pdp": {
+        "decision": "allow",
+        "effects": 1,
+        "ref": "allow",
+        "state_matches": true
+      },
+      "depth": 4,
+      "rego": "allow"
+    },
+    {
+      "agentzta": {
+        "decision": "deny",
+        "effects": 0,
+        "ref": "deny",
+        "state_matches": true
+      },
+      "case": 41,
+      "chain_pdp": {
+        "decision": "deny",
+        "effects": 0,
+        "ref": "deny",
+        "state_matches": true
+      },
+      "depth": 4,
+      "rego": "deny"
+    },
+    {
+      "agentzta": {
+        "decision": "allow",
+        "effects": 1,
+        "ref": "allow",
+        "state_matches": true
+      },
+      "case": 42,
+      "chain_pdp": {
+        "decision": "allow",
+        "effects": 1,
+        "ref": "allow",
+        "state_matches": true
+      },
+      "depth": 4,
+      "rego": "allow"
+    },
+    {
+      "agentzta": {
+        "decision": "deny",
+        "effects": 0,
+        "ref": "deny",
+        "state_matches": true
+      },
+      "case": 43,
+      "chain_pdp": {
+        "decision": "deny",
+        "effects": 0,
+        "ref": "deny",
+        "state_matches": true
+      },
+      "depth": 4,
+      "rego": "deny"
+    },
+    {
+      "agentzta": {
+        "decision": "deny",
+        "effects": 0,
+        "ref": "deny",
+        "state_matches": true
+      },
+      "case": 44,
+      "chain_pdp": {
+        "decision": "deny",
+        "effects": 0,
+        "ref": "deny",
+        "state_matches": true
+      },
+      "depth": 4,
+      "rego": "deny"
+    },
+    {
+      "agentzta": {
+        "decision": "deny",
+        "effects": 0,
+        "ref": "deny",
+        "state_matches": true
+      },
+      "case": 45,
+      "chain_pdp": {
+        "decision": "deny",
+        "effects": 0,
+        "ref": "deny",
+        "state_matches": true
+      },
+      "depth": 4,
+      "rego": "deny"
+    },
+    {
+      "agentzta": {
+        "decision": "allow",
+        "effects": 1,
+        "ref": "allow",
+        "state_matches": true
+      },
+      "case": 46,
+      "chain_pdp": {
+        "decision": "allow",
+        "effects": 1,
+        "ref": "allow",
+        "state_matches": true
+      },
+      "depth": 4,
+      "rego": "allow"
+    },
+    {
+      "agentzta": {
+        "decision": "deny",
+        "effects": 0,
+        "ref": "deny",
+        "state_matches": true
+      },
+      "case": 47,
+      "chain_pdp": {
+        "decision": "deny",
+        "effects": 0,
+        "ref": "deny",
+        "state_matches": true
+      },
+      "depth": 4,
+      "rego": "deny"
+    },
+    {
+      "agentzta": {
+        "decision": "deny",
+        "effects": 0,
+        "ref": "deny",
+        "state_matches": true
+      },
+      "case": 48,
+      "chain_pdp": {
+        "decision": "deny",
+        "effects": 0,
+        "ref": "deny",
+        "state_matches": true
+      },
+      "depth": 4,
+      "rego": "deny"
+    },
+    {
+      "agentzta": {
+        "decision": "deny",
+        "effects": 0,
+        "ref": "deny",
+        "state_matches": true
+      },
+      "case": 49,
+      "chain_pdp": {
+        "decision": "deny",
+        "effects": 0,
+        "ref": "deny",
+        "state_matches": true
+      },
+      "depth": 4,
+      "rego": "deny"
+    },
+    {
+      "agentzta": {
+        "decision": "deny",
+        "effects": 0,
+        "ref": "deny",
+        "state_matches": true
+      },
+      "case": 50,
+      "chain_pdp": {
+        "decision": "deny",
+        "effects": 0,
+        "ref": "deny",
+        "state_matches": true
+      },
+      "depth": 4,
+      "rego": "deny"
+    },
+    {
+      "agentzta": {
+        "decision": "deny",
+        "effects": 0,
+        "ref": "deny",
+        "state_matches": true
+      },
+      "case": 51,
+      "chain_pdp": {
+        "decision": "deny",
+        "effects": 0,
+        "ref": "deny",
+        "state_matches": true
+      },
+      "depth": 4,
+      "rego": "deny"
+    },
+    {
+      "agentzta": {
+        "decision": "deny",
+        "effects": 0,
+        "ref": "deny",
+        "state_matches": true
+      },
+      "case": 52,
+      "chain_pdp": {
+        "decision": "deny",
+        "effects": 0,
+        "ref": "deny",
+        "state_matches": true
+      },
+      "depth": 4,
+      "rego": "deny"
+    },
+    {
+      "agentzta": {
+        "decision": "allow",
+        "effects": 1,
+        "ref": "allow",
+        "state_matches": true
+      },
+      "case": 53,
+      "chain_pdp": {
+        "decision": "allow",
+        "effects": 1,
+        "ref": "allow",
+        "state_matches": true
+      },
+      "depth": 4,
+      "rego": "allow"
+    },
+    {
+      "agentzta": {
+        "decision": "allow",
+        "effects": 1,
+        "ref": "allow",
+        "state_matches": true
+      },
+      "case": 54,
+      "chain_pdp": {
+        "decision": "allow",
+        "effects": 1,
+        "ref": "allow",
+        "state_matches": true
+      },
+      "depth": 4,
+      "rego": "allow"
+    },
+    {
+      "agentzta": {
+        "decision": "deny",
+        "effects": 0,
+        "ref": "deny",
+        "state_matches": true
+      },
+      "case": 55,
+      "chain_pdp": {
+        "decision": "deny",
+        "effects": 0,
+        "ref": "deny",
+        "state_matches": true
+      },
+      "depth": 8,
+      "rego": "deny"
+    },
+    {
+      "agentzta": {
+        "decision": "deny",
+        "effects": 0,
+        "ref": "deny",
+        "state_matches": true
+      },
+      "case": 56,
+      "chain_pdp": {
+        "decision": "deny",
+        "effects": 0,
+        "ref": "deny",
+        "state_matches": true
+      },
+      "depth": 8,
+      "rego": "deny"
+    },
+    {
+      "agentzta": {
+        "decision": "refer",
+        "effects": 0,
+        "ref": "refer",
+        "state_matches": true
+      },
+      "case": 57,
+      "chain_pdp": {
+        "decision": "refer",
+        "effects": 0,
+        "ref": "refer",
+        "state_matches": true
+      },
+      "depth": 8,
+      "rego": "refer"
+    },
+    {
+      "agentzta": {
+        "decision": "allow",
+        "effects": 1,
+        "ref": "allow",
+        "state_matches": true
+      },
+      "case": 58,
+      "chain_pdp": {
+        "decision": "allow",
+        "effects": 1,
+        "ref": "allow",
+        "state_matches": true
+      },
+      "depth": 8,
+      "rego": "allow"
+    },
+    {
+      "agentzta": {
+        "decision": "deny",
+        "effects": 0,
+        "ref": "deny",
+        "state_matches": true
+      },
+      "case": 59,
+      "chain_pdp": {
+        "decision": "deny",
+        "effects": 0,
+        "ref": "deny",
+        "state_matches": true
+      },
+      "depth": 8,
+      "rego": "deny"
+    },
+    {
+      "agentzta": {
+        "decision": "allow",
+        "effects": 1,
+        "ref": "allow",
+        "state_matches": true
+      },
+      "case": 60,
+      "chain_pdp": {
+        "decision": "allow",
+        "effects": 1,
+        "ref": "allow",
+        "state_matches": true
+      },
+      "depth": 8,
+      "rego": "allow"
+    },
+    {
+      "agentzta": {
+        "decision": "deny",
+        "effects": 0,
+        "ref": "deny",
+        "state_matches": true
+      },
+      "case": 61,
+      "chain_pdp": {
+        "decision": "deny",
+        "effects": 0,
+        "ref": "deny",
+        "state_matches": true
+      },
+      "depth": 8,
+      "rego": "deny"
+    },
+    {
+      "agentzta": {
+        "decision": "deny",
+        "effects": 0,
+        "ref": "deny",
+        "state_matches": true
+      },
+      "case": 62,
+      "chain_pdp": {
+        "decision": "deny",
+        "effects": 0,
+        "ref": "deny",
+        "state_matches": true
+      },
+      "depth": 8,
+      "rego": "deny"
+    },
+    {
+      "agentzta": {
+        "decision": "deny",
+        "effects": 0,
+        "ref": "deny",
+        "state_matches": true
+      },
+      "case": 63,
+      "chain_pdp": {
+        "decision": "deny",
+        "effects": 0,
+        "ref": "deny",
+        "state_matches": true
+      },
+      "depth": 8,
+      "rego": "deny"
+    },
+    {
+      "agentzta": {
+        "decision": "allow",
+        "effects": 1,
+        "ref": "allow",
+        "state_matches": true
+      },
+      "case": 64,
+      "chain_pdp": {
+        "decision": "allow",
+        "effects": 1,
+        "ref": "allow",
+        "state_matches": true
+      },
+      "depth": 8,
+      "rego": "allow"
+    },
+    {
+      "agentzta": {
+        "decision": "deny",
+        "effects": 0,
+        "ref": "deny",
+        "state_matches": true
+      },
+      "case": 65,
+      "chain_pdp": {
+        "decision": "deny",
+        "effects": 0,
+        "ref": "deny",
+        "state_matches": true
+      },
+      "depth": 8,
+      "rego": "deny"
+    },
+    {
+      "agentzta": {
+        "decision": "deny",
+        "effects": 0,
+        "ref": "deny",
+        "state_matches": true
+      },
+      "case": 66,
+      "chain_pdp": {
+        "decision": "deny",
+        "effects": 0,
+        "ref": "deny",
+        "state_matches": true
+      },
+      "depth": 8,
+      "rego": "deny"
+    },
+    {
+      "agentzta": {
+        "decision": "deny",
+        "effects": 0,
+        "ref": "deny",
+        "state_matches": true
+      },
+      "case": 67,
+      "chain_pdp": {
+        "decision": "deny",
+        "effects": 0,
+        "ref": "deny",
+        "state_matches": true
+      },
+      "depth": 8,
+      "rego": "deny"
+    },
+    {
+      "agentzta": {
+        "decision": "deny",
+        "effects": 0,
+        "ref": "deny",
+        "state_matches": true
+      },
+      "case": 68,
+      "chain_pdp": {
+        "decision": "deny",
+        "effects": 0,
+        "ref": "deny",
+        "state_matches": true
+      },
+      "depth": 8,
+      "rego": "deny"
+    },
+    {
+      "agentzta": {
+        "decision": "deny",
+        "effects": 0,
+        "ref": "deny",
+        "state_matches": true
+      },
+      "case": 69,
+      "chain_pdp": {
+        "decision": "deny",
+        "effects": 0,
+        "ref": "deny",
+        "state_matches": true
+      },
+      "depth": 8,
+      "rego": "deny"
+    },
+    {
+      "agentzta": {
+        "decision": "deny",
+        "effects": 0,
+        "ref": "deny",
+        "state_matches": true
+      },
+      "case": 70,
+      "chain_pdp": {
+        "decision": "deny",
+        "effects": 0,
+        "ref": "deny",
+        "state_matches": true
+      },
+      "depth": 8,
+      "rego": "deny"
+    },
+    {
+      "agentzta": {
+        "decision": "allow",
+        "effects": 1,
+        "ref": "allow",
+        "state_matches": true
+      },
+      "case": 71,
+      "chain_pdp": {
+        "decision": "allow",
+        "effects": 1,
+        "ref": "allow",
+        "state_matches": true
+      },
+      "depth": 8,
+      "rego": "allow"
+    },
+    {
+      "agentzta": {
+        "decision": "allow",
+        "effects": 1,
+        "ref": "allow",
+        "state_matches": true
+      },
+      "case": 72,
+      "chain_pdp": {
+        "decision": "allow",
+        "effects": 1,
+        "ref": "allow",
+        "state_matches": true
+      },
+      "depth": 8,
+      "rego": "allow"
+    }
+  ]
+}

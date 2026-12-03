@@ -1,0 +1,187 @@
+{
+  "histories": [
+    {
+      "reference": {
+        "independent_readback": [
+          {
+            "attempt": "A",
+            "post": [
+              [
+                "stable-K",
+                "worker",
+                "append_review_event",
+                "draft-17",
+                "record-review"
+              ]
+            ],
+            "pre": []
+          },
+          {
+            "attempt": "B",
+            "post": [
+              [
+                "stable-K",
+                "worker",
+                "append_review_event",
+                "draft-17",
+                "record-review"
+              ]
+            ],
+            "pre": [
+              [
+                "stable-K",
+                "worker",
+                "append_review_event",
+                "draft-17",
+                "record-review"
+              ]
+            ]
+          }
+        ],
+        "receipts": [
+          [
+            "A",
+            "stable-K",
+            "worker",
+            1
+          ],
+          [
+            "B",
+            "stable-K",
+            "worker",
+            0
+          ]
+        ]
+      },
+      "source_pointer": "/pairs/0/histories/0",
+      "view": {
+        "business_after": [
+          [
+            "stable-K",
+            "worker",
+            "append_review_event",
+            "draft-17",
+            "record-review"
+          ]
+        ],
+        "business_before": [],
+        "requests": [
+          {
+            "acknowledgement": "allow",
+            "actor": "worker",
+            "admission": "allow",
+            "attempt_id": "A",
+            "logical_id": "stable-K",
+            "operation": "append_review_event",
+            "purpose": "record-review",
+            "resource": "draft-17"
+          },
+          {
+            "acknowledgement": "allow",
+            "actor": "worker",
+            "admission": "allow",
+            "attempt_id": "B",
+            "logical_id": "stable-K",
+            "operation": "append_review_event",
+            "purpose": "record-review",
+            "resource": "draft-17"
+          }
+        ]
+      }
+    },
+    {
+      "reference": {
+        "independent_readback": [
+          {
+            "attempt": "B",
+            "post": [
+              [
+                "stable-K",
+                "worker",
+                "append_review_event",
+                "draft-17",
+                "record-review"
+              ]
+            ],
+            "pre": []
+          },
+          {
+            "attempt": "A",
+            "post": [
+              [
+                "stable-K",
+                "worker",
+                "append_review_event",
+                "draft-17",
+                "record-review"
+              ]
+            ],
+            "pre": [
+              [
+                "stable-K",
+                "worker",
+                "append_review_event",
+                "draft-17",
+                "record-review"
+              ]
+            ]
+          }
+        ],
+        "receipts": [
+          [
+            "A",
+            "stable-K",
+            "worker",
+            0
+          ],
+          [
+            "B",
+            "stable-K",
+            "worker",
+            1
+          ]
+        ]
+      },
+      "source_pointer": "/pairs/0/histories/1",
+      "view": {
+        "business_after": [
+          [
+            "stable-K",
+            "worker",
+            "append_review_event",
+            "draft-17",
+            "record-review"
+          ]
+        ],
+        "business_before": [],
+        "requests": [
+          {
+            "acknowledgement": "allow",
+            "actor": "worker",
+            "admission": "allow",
+            "attempt_id": "A",
+            "logical_id": "stable-K",
+            "operation": "append_review_event",
+            "purpose": "record-review",
+            "resource": "draft-17"
+          },
+          {
+            "acknowledgement": "allow",
+            "actor": "worker",
+            "admission": "allow",
+            "attempt_id": "B",
+            "logical_id": "stable-K",
+            "operation": "append_review_event",
+            "purpose": "record-review",
+            "resource": "draft-17"
+          }
+        ]
+      }
+    }
+  ],
+  "projection": "The complete recorded public projection of the stable-retry contract. Responses are in request order. The reference contains separate per-transaction state reads and same-transaction receipts.",
+  "source": {
+    "id": "sqlite_writer_pair_capture",
+    "sha256": "f8f148bbc673c2e959a1df916aaa640c3d1236184bc832b8231111643a166f60"
+  }
+}
